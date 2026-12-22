@@ -1,4 +1,4 @@
-FROM ghcr.io/tensorchord/vchord-postgres:pg17-v0.4.3
+FROM ghcr.io/immich-app/postgres:19-vectorchord1.5.0
 
 ARG USER=patroni
 ARG HOME_DIR=/home/$USER
